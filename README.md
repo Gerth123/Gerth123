@@ -30,13 +30,11 @@ sodass auf dem Zielserver nie gebaut wird.
 `Django REST · Angular · PostgreSQL · Docker Compose · GitHub Actions · GHCR · Nginx`
 
 ### [voice-agent](https://github.com/Gerth123/voice-agent)
-MVP eines KI-Sprachassistenten für eingehende Anrufe, ausgelegt auf EU-Hosting und
-Datensparsamkeit. Führt strukturierte Gesprächszusammenfassungen, bucht Termine direkt in
-freie Kalenderslots über iCal/CalDAV und meldet sich per WhatsApp. Die Provider für STT, TTS
-und LLM sind hinter Adaptern austauschbar, davor liegt eine eigene Privacy-Schicht.
-Klare KI-Offenlegung zu Gesprächsbeginn ist fest eingebaut.
+Eigenes Projekt, frühes MVP. Ziel ist ein Sprachassistent für eingehende Anrufe mit
+EU-Hosting, Datensparsamkeit und klarer KI-Offenlegung. Datenmodell, API und Docker-Setup
+stehen, die Sprachverarbeitung ist in Arbeit.
 
-`FastAPI · Angular · Alembic · n8n · Docker Compose`
+`FastAPI · Angular · Alembic · PostgreSQL · n8n · Docker Compose`
 
 ### [Videoflix](https://github.com/Gerth123/Videoflix-Backend)
 Streaming-Plattform mit Django-REST-Backend und Angular-Frontend. Video-Uploads werden
